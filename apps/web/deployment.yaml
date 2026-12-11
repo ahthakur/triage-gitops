@@ -13,6 +13,7 @@ spec:
       securityContext:
         runAsNonRoot: true
         seccompProfile: {type: RuntimeDefault}
+	runAsUser: 0
       containers:
       - name: web
         image: quay.io/nginx/nginx-unprivileged:1.27
